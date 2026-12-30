@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My daily tasks</title>
+</head>
+
+<body>
+    <header>
+        <h1>My daily Tasks</h1>
+        <p>Organize your day and your daily tasks</p>
+
+    </header>
+    <main>
+        <section>
+            <h2>Add New Task</h2>
+
+            <form>
+                <label for="title">Task Title</label>
+                <input type="text" id="title" placeholder="Enter task title" required>
+
+                <label for="date">Due Date</label>
+                <input type="date" id="date">
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+        <section>
+            <h2>My Tasks</h2>
+
+            <button>All</button>
+            <button>Active</button>
+            <button>Completed</button>
+            <ul>
+                <li>
+                    <input type="checkbox">
+                    <span>Complete MERN Assignment</span>
+                    <span class="high">High</span>
+                    <time>01 Jan 2027</time>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li>
+                    <input type="checkbox">
+                    <span>Practice Git Commands</span>
+                    <span class="medium">Medium</span>
+                    <time>02 Jan 2027</time>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span>Watch HTML Lectures</span>
+                    <span class="low">Low</span>
+                    <time>30 Dec 2026</time>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Learn CSS Flexbox</span>
+                    <span class="high">High</span>
+                    <time>03 Jan 2027</time>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span>Install VS Code</span>
+                    <span class="medium">Medium</span>
+                    <time>29 Dec 2026</time>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 My Daily Tasks | Usama Atiq</p>
+    </footer>
+
+</body>
+
+</html>
